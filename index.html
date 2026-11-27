@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Inscrições - Torneio 2v2 Stumble Cups</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<h1>🏆 Torneio 2v2 Stumble Cups</h1>
+
+
+<p class="subtitulo">
+Inscreva sua dupla no campeonato
+</p>
+
+
+
+<div class="status-box">
+
+
+<h3 id="status">
+🟢 Inscrições abertas
+</h3>
+
+
+<p>
+Duplas inscritas:
+</p>
+
+
+<h2>
+<span id="quantidade">
+0
+</span>
+/
+<span id="limite">
+32
+</span>
+</h2>
+
+
+<p id="vagas">
+32 vagas restantes
+</p>
+
+
+</div>
+
+
+
+
+
+<!-- TELA QUANDO FECHAR -->
+
+<div id="inscricaoFechada" style="display:none;text-align:center;">
+
+
+<h1>
+🔴 Inscrições encerradas
+</h1>
+
+
+<p>
+Duplas inscritas:
+</p>
+
+
+<h2>
+
+<span id="totalFechado">
+0
+</span>
+
+/32
+
+</h2>
+
+
+</div>
+
+
+
+
+
+
+<!-- FORMULÁRIO -->
+
+<form id="formulario">
+
+
+<label>
+Nick do Capitão
+</label>
+
+
+<input
+type="text"
+id="capitao"
+placeholder="Digite o nick do capitão"
+required
+>
+
+
+
+
+<label>
+Nick do Segundo Jogador
+</label>
+
+
+<input
+type="text"
+id="jogador2"
+placeholder="Digite o nick do segundo jogador"
+required
+>
+
+
+
+
+<label>
+Discord do Capitão
+</label>
+
+
+<input
+type="text"
+id="discordCapitao"
+placeholder="Discord do capitão"
+required
+>
+
+
+
+
+<label>
+Discord do Segundo Jogador
+</label>
+
+
+<input
+type="text"
+id="discordJogador2"
+placeholder="Discord do segundo jogador"
+required
+>
+
+
+
+
+<button type="submit">
+
+Inscrever Dupla
+
+</button>
+
+
+
+</form>
+
+
+
+<p id="mensagem"></p>
+
+
+
+</div>
+
+
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>

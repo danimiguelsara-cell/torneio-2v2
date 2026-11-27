@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin - Torneio 1v1</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<h1>🏆 Painel Administrativo</h1>
+
+
+
+<div id="loginArea">
+
+
+<h2>Login</h2>
+
+
+<input 
+type="password"
+id="senha"
+placeholder="Senha">
+
+
+<button onclick="login()">
+Entrar
+</button>
+
+
+<p id="loginMensagem"></p>
+
+
+</div>
+
+
+
+
+
+
+
+<div id="painel" style="display:none;">
+
+
+
+<h2>📊 Controle do Torneio</h2>
+
+
+
+<div class="dashboard">
+
+
+<div class="card">
+
+<h3>👥 Inscritos</h3>
+
+<p id="contador">
+0
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>🎯 Limite</h3>
+
+<p id="limite">
+0
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>📌 Restantes</h3>
+
+<p id="restantes">
+0
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>Status</h3>
+
+<p id="status">
+-
+</p>
+
+
+<button onclick="alterarStatus()">
+
+Abrir / Fechar
+
+</button>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+<h2>👥 Lista de inscritos</h2>
+
+
+
+<input 
+id="pesquisa"
+placeholder="Pesquisar jogador"
+oninput="carregarInscritos()">
+
+
+
+<br><br>
+
+
+
+<button onclick="carregarInscritos()">
+
+🔄 Atualizar Lista
+
+</button>
+
+
+
+<button onclick="exportarLista()">
+
+📥 Exportar Lista
+
+</button>
+
+
+
+
+
+
+
+<table>
+
+
+<thead>
+
+<tr>
+
+<th>#</th>
+
+<th>Capitão</th>
+
+<th>Jogador 2</th>
+
+<th>Discord</th>
+
+<th>Data</th>
+
+<th>Ação</th>
+
+</tr>
+
+
+</thead>
+
+
+
+<tbody id="lista">
+
+
+</tbody>
+
+
+
+</table>
+
+
+
+
+
+
+
+
+
+<hr>
+
+
+
+<h2>🏆 Chaveamento</h2>
+
+
+
+<h3 id="faseAtual">
+
+Fase: -
+
+</h3>
+
+
+
+
+<button onclick="gerarChaveamento()">
+
+🎲 Gerar Chaveamento
+
+</button>
+
+
+
+<button onclick="gerarProximaFase()">
+
+➡️ Gerar Próxima Fase
+
+</button>
+
+
+
+
+
+<div id="chaveamento">
+
+</div>
+
+
+
+
+
+
+
+<div id="campeao">
+
+</div>
+
+
+
+
+
+
+
+<br>
+
+
+<button onclick="sair()">
+
+🚪 Sair
+
+</button>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+<script src="admin.js"></script>
+
+
+</body>
+
+</html>

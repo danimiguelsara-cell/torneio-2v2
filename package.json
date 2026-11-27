@@ -1,0 +1,13 @@
+{
+  "name": "torneio2v2",
+  "version": "1.0.0",
+  "description": "Site de inscrições Torneio 2v2 Stumble Cups",
+  "main": "servidor.js",
+  "scripts": {
+    "start": "node servidor.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}
